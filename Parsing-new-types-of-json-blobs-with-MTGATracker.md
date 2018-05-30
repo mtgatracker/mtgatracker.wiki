@@ -34,7 +34,7 @@ json_block = {
 }
 ```
 
-Therefore, the parser can check if 1) block title exists, and 2) if so, if it matches, e.g.:
+Therefore, the dispatcher can check if 1) block title exists, and 2) if so, if it matches, e.g.:
 
 ```
     elif "block_title" in blob and blob["block_title"] == "PlayerInventory.GetPlayerCardsV3":
