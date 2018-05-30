@@ -1,8 +1,8 @@
 If there's a json blob that you know appears in the log, it's probably pretty easy to get MTGATracker to start recognizing it. You only need to make two modifications:
 
-1: Create a "parser" function that accepts a dict (the json blob) in `parsers.py`. Do your custom logic on that data here.
-2: Modify a "dispatcher" that conditionally routes a json blob to your parser function in `dispatchers.py` .
-2.1: **Note**: if the blob you are interested in is not super descriptive, the title of the block may already be patched in. Consider the raw log of `GetPlayerCardsV3` for example:
+1. Create a "parser" function that accepts a dict (the json blob) in `parsers.py`. Do your custom logic on that data here.
+2. Modify a "dispatcher" that conditionally routes a json blob to your parser function in `dispatchers.py` .
+2.1. **Note**: if the blob you are interested in is not super descriptive, the title of the block may already be patched in. Consider the raw log of `GetPlayerCardsV3` for example:
 
 ```
 4/10/2018 10:22:34 AM Response 100: PlayerInventory.GetPlayerCardsV3 {
