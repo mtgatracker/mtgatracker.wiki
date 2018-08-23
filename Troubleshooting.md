@@ -1,3 +1,43 @@
+# Troubleshooting 101
+
+Can't get MTGATracker to work? Do these steps first to get some info, then come get our attention in [Discord#troubleshooting](https://discord.gg/S7d76D9)
+
+### 1. Check if mtgatracker_backend.exe is running. This is the process that reads the log file and sends info to the UI.
+
+1.1. Open Task Manager and MTGATracker
+1.2. Find the MTGATracker drop down
+1.3. Note if mtgatracker_backend.exe is present.
+
+In this screenshot, mtgatracker_backend.exe is present:
+
+TODO: add screenshot link
+
+In this screenshot, mtgatracker_backend.exe is missing:
+
+TODO: add screenshot link
+
+### 2. Put MTGATracker into debug mode. Check for any error output.
+2.1. Press the settings icon
+2.2. Turn on "Debug Mode" in the General tab.
+2.3. Restart MTGATracker
+2.4. Note any error messages or other output in the console tab of the dev tools window. (Best if you take a screenshot!)
+
+Example:
+
+### 3. (Only if mtgatracker_backend.exe not present in step 1) Check for error output when launching mtgatracker_backend.exe manually
+
+3.1. Open cmd.exe
+3.2. Type the following, line by line:
+```
+cd %APPDATA%\..\Local\mtgatracker\app-<VERSION>\resources\appdist\mtgatracker_backend\
+mtgatracker_backend.exe
+```
+3.3. Note if the program crashes, or runs continuously. Note any output. (Screenshots are best!)
+
+Example:
+
+Once you've collected this data, messages us in the troubleshooting channel (or check below for solutions to issues we've seen before).
+
 # Stuff that worked for others and might work for you(?)
 
 After troubleshooting sessions, these are the solutions that eventually worked. YMMV, each of these cases was unique in their own way.
