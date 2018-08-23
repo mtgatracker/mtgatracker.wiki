@@ -24,6 +24,7 @@ In this screenshot, mtgatracker_backend.exe is missing:
 - 2.4. Note any error messages or other output in the console tab of the dev tools window. (Best if you take a screenshot!)
 
 Example:
+![](https://github.com/mtgatracker/mtgatracker/blob/master/.readme_data/debug.png?raw=true)
 
 ### 3. (Only if mtgatracker_backend.exe not present in step 1) Check for error output when launching mtgatracker_backend.exe manually
 
