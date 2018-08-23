@@ -10,11 +10,11 @@ Can't get MTGATracker to work? Do these steps first to get some info, then come 
 
 In this screenshot, mtgatracker_backend.exe is present:
 
-TODO: add screenshot link
+![](https://github.com/mtgatracker/mtgatracker/blob/master/.readme_data/present.png?raw=true)
 
 In this screenshot, mtgatracker_backend.exe is missing:
 
-TODO: add screenshot link
+![](https://raw.githubusercontent.com/mtgatracker/mtgatracker/master/.readme_data/missing.png)
 
 ### 2. Put MTGATracker into debug mode. Check for any error output.
 
@@ -36,6 +36,7 @@ mtgatracker_backend.exe
 - 3.3. Note if the program crashes, or runs continuously. Note any output. (Screenshots are best!)
 
 Example:
+![](https://raw.githubusercontent.com/mtgatracker/mtgatracker/master/.readme_data/backend_error.png)
 
 Once you've collected this data, messages us in the troubleshooting channel (or check below for solutions to issues we've seen before).
 
