@@ -4,11 +4,9 @@ Can't get MTGATracker to work? Do these steps first to get some info, then come 
 
 ### 1. Check if mtgatracker_backend.exe is running. This is the process that reads the log file and sends info to the UI.
 
-1.1. Open Task Manager and MTGATracker
-
-1.2. Find the MTGATracker drop down
-
-1.3. Note if mtgatracker_backend.exe is present.
+- 1.1. Open Task Manager and MTGATracker
+- 1.2. Find the MTGATracker drop down
+- 1.3. Note if mtgatracker_backend.exe is present.
 
 In this screenshot, mtgatracker_backend.exe is present:
 
