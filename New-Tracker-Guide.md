@@ -1,1 +1,27 @@
-This doc is still a work in progress... Try again later?
+_(Pardon the dust... this page is still a work in progress!)_
+
+### What's MTGATracker?
+
+MTGATracker is comprised of three main parts:
+
+1. MTGATracker, the desktop application
+1. [Inspector](https://inspector.mtgatracker.com), the web-based companion app
+1. [Who Tracks The Trackers?](https://blog.mtgatracker.com), the MTGATracker blog
+
+### The Desktop Application
+
+MTGATracker is an application you run alongside Magic: the Gathering Arena. The program reads the MTGA log file to track game state, and offers an overlay to help in various in-game scenarios.
+
+_(TODO: screenshots pointing out all the features)_
+
+### Inspector, The Web-Based Application
+
+MTGATracker: Inspector is a web-based application that shows you the data you've collected with MTGATracker. With Inspector, you can see your deck's win/loss rate, how your individual decks stack up against various colors, which cards you picks during drafts, and even your entire play history down to the individual game played. When viewing a single game, Inspector shows you which cards your opponent played, in case you face some spectacular jank, and want to try to make it yourself!
+
+_(TODO: screenshots of inspector)_
+
+### The Blog
+
+At WTTT, we create analytical pieces exploring the aggregate data and trends we've discovered in MTGATracker data. For example, in addition to scheduled meta reports [like the post-Dominaria report](https://blog.mtgatracker.com/mtgatracker-report-dominaria), we also post one-off reports exploring hot topics, such as [Debunking the Evil Shuffler](https://blog.mtgatracker.com/debunking-the-evil-shuffler) and [Report: Exploring Weekend Events](https://blog.mtgatracker.com/report-exploring-weekend-events).
+
+All MTGATracker tools are open source, and are getting better all the time! We add new features to MTGATracker about once every other week. Want to help contribute? Fork us here on GitHub, and make some pull requests! Our maintainers don't bite :)
