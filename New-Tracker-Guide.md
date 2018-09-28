@@ -1,6 +1,6 @@
 _(Pardon the dust... this page is still a work in progress!)_
 
-### What's MTGATracker?
+### What _is_ MTGATracker?
 
 MTGATracker is comprised of three main parts:
 
