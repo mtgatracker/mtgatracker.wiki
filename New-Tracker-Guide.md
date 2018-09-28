@@ -40,4 +40,6 @@ At WTTT, we create analytical pieces exploring the aggregate data and trends we'
 
 ![Report: Exploring Events](https://i.imgur.com/mlmZGZE.png)
 
+## And More To Come!
+
 All MTGATracker tools are open source, and are getting better all the time! We add new features to MTGATracker about once every other week. Want to help contribute? Fork us here on GitHub, and make some pull requests! Our maintainers don't bite :)
