@@ -14,6 +14,10 @@ MTGATracker is an application you run alongside Magic: the Gathering Arena. The 
 
 ![Tracker Features](https://i.imgur.com/drjM4D7.png)
 
+MTGATracker will also help you pick which cards you need most with it's **live draft collection view.**
+
+![Draft Collection Helper](https://i.imgur.com/25k40mU.jpg)
+
 ### Inspector, The Web-Based Application
 
 MTGATracker: Inspector is a web-based application that shows you the data you've collected with MTGATracker. With Inspector, you can see your deck's win/loss rate, how your individual decks stack up against various colors, which cards you picks during drafts, and even your entire play history down to the individual game played. When viewing a single game, Inspector shows you which cards your opponent played, in case you face some spectacular jank, and want to try to make it yourself!
