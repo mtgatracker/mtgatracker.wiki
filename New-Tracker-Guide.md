@@ -22,10 +22,22 @@ MTGATracker will also help you pick which cards you need most with it's **live d
 
 MTGATracker: Inspector is a web-based application that shows you the data you've collected with MTGATracker. With Inspector, you can see your deck's win/loss rate, how your individual decks stack up against various colors, which cards you picks during drafts, and even your entire play history down to the individual game played. When viewing a single game, Inspector shows you which cards your opponent played, in case you face some spectacular jank, and want to try to make it yourself!
 
-_(TODO: screenshots of inspector)_
+Inspector Deck View
+
+![Inspector Home](https://i.imgur.com/VMJAKwH.png)
+
+Inspector Single-Game View
+
+![Inspector Single Game View](https://i.imgur.com/q69wwMk.png)
+
+Inspector Profile View
+
+![Inspector Profile View](https://i.imgur.com/v4qGYDM.png)
 
 ### The Blog
 
 At WTTT, we create analytical pieces exploring the aggregate data and trends we've discovered in MTGATracker data. For example, in addition to scheduled meta reports [like the post-Dominaria report](https://blog.mtgatracker.com/mtgatracker-report-dominaria), we also post one-off reports exploring hot topics, such as [Debunking the Evil Shuffler](https://blog.mtgatracker.com/debunking-the-evil-shuffler) and [Report: Exploring Weekend Events](https://blog.mtgatracker.com/report-exploring-weekend-events).
+
+![Report: Exploring Events](https://i.imgur.com/mlmZGZE.png)
 
 All MTGATracker tools are open source, and are getting better all the time! We add new features to MTGATracker about once every other week. Want to help contribute? Fork us here on GitHub, and make some pull requests! Our maintainers don't bite :)
