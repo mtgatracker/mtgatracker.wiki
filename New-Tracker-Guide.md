@@ -28,7 +28,7 @@ Inspector Deck View
 
 Inspector Single-Game View
 
-![Inspector Single Game View](https://i.imgur.com/q69wwMk.png)
+![Inspector Single Game View](https://i.imgur.com/56dn1fx.png)
 
 Inspector Profile View
 
