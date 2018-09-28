@@ -16,7 +16,7 @@ MTGATracker is an application you run alongside Magic: the Gathering Arena. The 
 
 MTGATracker will also help you pick which cards you need most with it's **live draft collection view.**
 
-![Draft Collection Helper](https://i.imgur.com/25k40mU.jpg)
+![Draft Collection Helper](https://i.imgur.com/undefined.png)
 
 ### Inspector, The Web-Based Application
 
