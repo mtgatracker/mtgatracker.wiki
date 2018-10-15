@@ -49,7 +49,11 @@ After troubleshooting sessions, these are the solutions that eventually worked. 
 
 In this case, you should see NO changes in the tracker, at all, ever. You will not see decklists, you will not get draft helper, etc.
 
-### Case 1: Wbem was (accidentally) removed from system path
+### Case 1: MTGA is installed on a different disk than MTGATracker
+
+In this case, MTGATracker is looking on the wrong disk for the MTGA output log file. Fix this by installing version 4.2.2 or later, and using the settings panel to locate the log path manually.
+
+### Case 2: Wbem was (accidentally) removed from system path
 
 In this case, launching MTGATracker from the command line yielded this error:
 
@@ -63,7 +67,7 @@ operable program or batch file.
 
 The most important part was **'WMIC' is not recognized as an internal or external command.** If you see this, this may be your issue. To fix, add the directory `C:\Windows\System32\wbem` back onto your path, per [superuser](https://superuser.com/questions/124239/what-is-the-default-path-environment-variable-setting-on-fresh-install-of-window).
 
-### Case 2: Unknown WMIC Exception
+### Case 3: Unknown WMIC Exception
 
 In this case, launching MTGATracker from the command line yielded this error:
 
