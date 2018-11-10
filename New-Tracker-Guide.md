@@ -16,7 +16,7 @@ MTGATracker is comprised of three main parts:
 
 ### The Desktop Application
 
-MTGATracker is an application you run alongside Magic: the Gathering Arena. The program reads the MTGA log file to track game state, and offers an overlay to help in various in-game scenarios, and reports game data to our web-based application, Inspector.
+MTGATracker is an application you run alongside Magic: the Gathering Arena. The program reads the MTGA log file to track game state, offers an overlay to help in various in-game scenarios, and reports game data to our web-based application, Inspector.
 
 ![Tracker Features](https://raw.githubusercontent.com/mtgatracker/mtgatracker/master/.readme_data/new_tracker_guide_graphic.png)
 
