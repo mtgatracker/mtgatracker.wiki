@@ -6,7 +6,7 @@
 - MTGATracker only watches for **changes** in the log; it won't read the whole thing. Make sure MTGATracker is running while you're playing if you want it to record game information!
 - Don't start MTGATracker in the middle of a game; it will currently get confused. (We have [a bug open](https://github.com/mtgatracker/mtgatracker/issues/39) to fix this someday)
 
-### What _is_ MTGATracker?
+# What _is_ MTGATracker?
 
 MTGATracker is comprised of three main parts:
 
