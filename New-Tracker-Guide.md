@@ -4,7 +4,7 @@
 - Don't like per-deck winrates in the UI? Hide them with the settings in the Win / Loss counters tab! **There are tons of configurable settings, be sure to check them out** so MTGATracker looks and runs the way you like!
 - MTGATracker watches the MTGA output_log.txt . If MTGA can't write to the log, MTGATracker can't read from it!
 - MTGATracker only watches for **changes** in the log; it won't read the whole thing. Make sure MTGATracker is running while you're playing if you want it to record game information!
-- Don't start MTGATracker in the middle of a game; it will currently get confused. (We have [a bug open](https://github.com/mtgatracker/mtgatracker/issues/39) to fix this someday)
+- Don't start MTGATracker in the middle of a game; currently it will get confused. (We have [a bug open](https://github.com/mtgatracker/mtgatracker/issues/39) to fix this someday)
 
 # What _is_ MTGATracker?
 
