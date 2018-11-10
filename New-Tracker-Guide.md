@@ -24,7 +24,7 @@ MTGATracker will also help you pick which cards you need most with it's **live d
 
 ![Draft Collection Helper](https://i.imgur.com/YjlkDH4.jpg)
 
-MTGATracker also includes a live "action log" that records most in-game actions (in case you miss some screen on action)
+MTGATracker also includes a live "action log" that records most in-game actions (in case you miss some on-screen action)
 
 ![Action Log](https://raw.githubusercontent.com/mtgatracker/mtgatracker/master/.readme_data/aciton_log.jpg)
 
