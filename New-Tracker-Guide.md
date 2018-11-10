@@ -1,6 +1,6 @@
 ## MTGATracker Quick Tips
 
-- It's **always** a good idea to show MTGATracker your decks on each launch (click Decks, then click Home). Otherwise, if your deck has changed since MTGATracker last ran, MTGATracker may have unexpected behavior! This is also [a great way to test if MTGATracker is running properly](https://twitter.com/MTGATrackerDevs/status/1059709075917725698).
+- It's **always** a good idea to show MTGATracker your decks on each launch (click Decks, then click Home). If you enter a game with a deck that has changed since MTGATracker last saw it, MTGATracker may have unexpected behavior or show you the wrong decklist! This quick 2-second check is also [a great way to test if MTGATracker is running properly](https://twitter.com/MTGATrackerDevs/status/1059709075917725698).
 - Don't like per-deck winrates in the UI? Hide them with the settings in the Win / Loss counters tab! **There are tons of configurable settings, be sure to check them out** so MTGATracker looks and runs the way you like!
 - MTGATracker watches the MTGA output_log.txt . If MTGA can't write to the log, MTGATracker can't read from it!
 - MTGATracker only watches for **changes** in the log; it won't read the whole thing. Make sure MTGATracker is running while you're playing if you want it to record game information!
