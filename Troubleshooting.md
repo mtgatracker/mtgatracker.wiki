@@ -32,7 +32,7 @@ Example:
 - 3.2. Type the following, line by line:
 ```
 cd %APPDATA%\..\Local\mtgatracker\app-<VERSION>\resources\appdist\mtgatracker_backend\
-mtgatracker_backend.exe
+mtgatracker_backend.exe -p 5678
 ```
 - 3.3. Note if the program crashes, or runs continuously. Note any output. (Screenshots are best!)
 
