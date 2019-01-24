@@ -29,7 +29,7 @@ Example:
 ### 3. (Only if mtgatracker_backend.exe not present in step 1) Check for error output when launching mtgatracker_backend.exe manually
 
 - 3.1. Open cmd.exe
-- 3.2. Type the following, line by line:
+- 3.2. Type the following, line by line: (NOTE: make sure to replace `<VERSION>` with the version number you installed, e.g. 5.1.0)
 ```
 cd %APPDATA%\..\Local\mtgatracker\app-<VERSION>\resources\appdist\mtgatracker_backend\
 mtgatracker_backend.exe -p 5678
