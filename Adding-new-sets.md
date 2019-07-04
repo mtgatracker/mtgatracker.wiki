@@ -27,6 +27,7 @@ I always mess this up, so figured I'd write down the process this time.
 
 1. Update requirements.txt
 1. Update electron/package.json
+1. cd electron; npm install
 1. **Important!** `rm -r appdist`
 1. Build mtgatracker, test it out
 1. Publish away!
